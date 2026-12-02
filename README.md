@@ -1,28 +1,242 @@
-## Hi there 👋
 
-# 💫 About Me:
-I am an Information Systems graduate passionate about creating seamless digital experiences. I bridge the gap between user centric UI/UX design and clean, responsive Front End development. I love analyzing systems, solving problems, and turning ideas into functional code.
+<!-- GOWYS PROFILE README -->
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hgabigael_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/HugoAbigael) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/zooeyss) 
+<div align="center">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Gowys&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Gowys&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Gowys&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+# G O W Y S .
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Gowys&theme=dracula&no-frame=false&no-bg=true&margin-w=4)
+<!-- Animated typing introduction -->
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<a href="https://github.com/Gowys">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A6E3A1&center=true&vCenter=true&width=500&lines=currently+in+my+developer+arc.;turning+ideas+into+questionable+code.;frontend+enjoyer+%2F+UI+enthusiast;it+works+on+my+machine.;locked+in+(allegedly)." alt="Animated introduction" />
+</a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Gowys&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br/>
+
+**Information Systems Graduate · Frontend Enthusiast · UI/UX**
+
+*building cool stuff, breaking things, learning in public.*
+
+<br/>
+
+<a href="https://linkedin.com/in/HugoAbigael">
+  <img src="https://img.shields.io/badge/LinkedIn-181825?style=for-the-badge&logo=linkedin&logoColor=A6E3A1"/>
+</a>
+<a href="https://instagram.com/hgabigael_">
+  <img src="https://img.shields.io/badge/Instagram-181825?style=for-the-badge&logo=instagram&logoColor=F5C2E7"/>
+</a>
+<a href="https://x.com/zooeyss">
+  <img src="https://img.shields.io/badge/Twitter-181825?style=for-the-badge&logo=x&logoColor=CDD6F4"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/status-locked_in_(allegedly)-A6E3A1?style=flat-square&labelColor=181825"/>
+<img src="https://img.shields.io/badge/brain-404_not_found-F38BA8?style=flat-square&labelColor=181825"/>
+<img src="https://komarev.com/ghpvc/?username=Gowys&label=NPCs+visited&color=6c7086&style=flat-square"/>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Gowys&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 01. the lore.
+
+> "The code was working yesterday."
+
+I'm an **Information Systems graduate** who enjoys the intersection of design, technology, and human behavior.
+
+I like building responsive interfaces, understanding how systems work, and turning random ideas into actual digital products.
+
+Currently in my **frontend developer arc**, learning by building things instead of collecting tutorials.
+
+```ts
+const gowys = {
+  location: "Indonesia",
+  education: "Information Systems",
+  class: "Frontend Developer",
+  subclass: "UI/UX Enthusiast",
+
+  interests: [
+    "Creative development",
+    "Interface design",
+    "System analysis",
+    "Internet culture",
+    "Building random stuff"
+  ],
+
+  currentlyLearning: [
+    "TypeScript",
+    "Next.js",
+    "Modern React",
+    "Software architecture"
+  ],
+
+  weakness: "Starting another side project",
+  specialAbility: "It works on my machine",
+  status: "Character development in progress"
+};
+```
+
+<details>
+<summary>classified developer lore (click to reveal)</summary>
+
+<br/>
+
+- survived the great `npm install` incident.
+- defeated the ENOSPC storage demon.
+- discovered that folders with capital letters are apparently illegal in npm.
+- occasionally understands the code on the first attempt.
+- spends 30 minutes choosing a font and 5 minutes writing logic.
+- still waiting for the legendary bug-free deployment.
+
+**character development is real.**
+
+</details>
+
+---
+
+## 02. inventory.
+
+<div align="center">
+
+### frontend loadout
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark&perline=8"/>
+
+### design equipment
+
+<img src="https://skillicons.dev/icons?i=figma,ps,pr&theme=dark&perline=8"/>
+
+### tools & infrastructure
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,npm,vercel,supabase,firebase&theme=dark&perline=8"/>
+
+</div>
+
+<details>
+<summary>expanded inventory / other technologies I've explored</summary>
+
+<br/>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,php,dart,r&theme=dark&perline=8"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=flutter,vue,redux,express,laravel,bootstrap,mysql,mongodb&theme=dark&perline=8"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,jenkins,postman,gitlab&theme=dark&perline=8"/>
+
+</div>
+
+</details>
+
+---
+
+## 03. currently cooking.
+
+| Project | Description | Status |
+| :--- | :--- | :---: |
+| [**PATUNGIN**](https://github.com/Gowys/patungin) | An Indonesian split-bill app with manga aesthetics and chaotic internet humor. | `WIP` |
+| **Developer Arc** | Learning, experimenting, and building better digital experiences. | `ongoing` |
+
+> Side projects are just side quests with more bugs.
+
+---
+
+## 04. the developer arc.
+
+<div align="center">
+
+<img width="90%" src="https://streak-stats.demolab.com/?user=Gowys&theme=catppuccin-mocha&hide_border=true&background=0D1117&ring=A6E3A1&fire=F9E2AF&currStreakLabel=A6E3A1" alt="GitHub contribution streak"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/successful_build-%2B1000_aura-A6E3A1?style=flat-square&labelColor=181825"/>
+<img src="https://img.shields.io/badge/production_bug-%E2%88%921000_aura-F38BA8?style=flat-square&labelColor=181825"/>
+
+</div>
+
+---
+
+## 05. farming green pixels.
+
+<div align="center">
+
+<!-- ARCADE_ANIMATION -->
+
+*eating commits instead of touching grass.*
+
+</div>
+
+---
+
+## 06. developer incident report.
+
+```text
+INCIDENT: THE GREAT NPM INSTALL INCIDENT
+
+[LOG] Initializing Next.js...
+[LOG] Installing dependencies...
+[ERR] ENOSPC: no space left on device.
+[LOG] Experiencing character development...
+[LOG] Deleting node_modules...
+[LOG] Installing dependencies again...
+[OK ] Localhost is finally alive.
+
+CAUSE OF INCIDENT : questionable disk management.
+CURRENT STATUS    : survived.
+AURA RECOVERED    : +1000.
+```
+
+<details>
+<summary>open the forbidden developer wisdom</summary>
+
+<br/>
+
+```js
+while (alive) {
+  eat();
+  code();
+  debug();
+  learn();
+  sleep();
+}
+```
+
+**Everybody is out partying except me.**
+
+**I'm fighting a TypeScript error.**
+
+</details>
+
+---
+
+<div align="center">
+
+### `404: touching grass not found.`
+
+**Thanks for stopping by this corner of the internet.**
+
+*Stay curious. Stay creative. Keep shipping.*
+
+<br/>
+
+<a href="https://github.com/Gowys?tab=repositories">
+  <img src="https://img.shields.io/badge/explore_my_side_quests-181825?style=for-the-badge&logo=github&logoColor=A6E3A1"/>
+</a>
+
+<br/><br/>
+
+<sub>made with questionable sleep schedules and a surprisingly functional keyboard.</sub>
+
+<br/>
+
+<sub>絶対的映画 — absolute cinema.</sub>
+
+</div>
